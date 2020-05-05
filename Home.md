@@ -1,1 +1,1 @@
-Welcome to the hopebilling wiki!
+Welcome to the HopeBilling Documentation!
