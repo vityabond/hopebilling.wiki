@@ -14,5 +14,5 @@ After successful installation, the user login will be at the root directory itse
 
 ## Demo 
 
-- <a href="http://demo.hopebilling.com/admin/login" target="_blank">Admin Panel</a> [User: `user` ; Password : `user`]
-- <a href="http://demo.hopebilling.com/login" target="_blank">User Panel</a> [User: `admin` ; Password : `admin`]
+- <a href="http://demo.hopebilling.com/admin/login" target="_blank">Admin Panel</a> [User: `admin` ; Password : `admin`]
+- <a href="http://demo.hopebilling.com/login" target="_blank">User Panel</a> [User: `user` ; Password : `user`]
